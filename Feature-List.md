@@ -1,0 +1,28 @@
+## Feature List
+
+- User Log In / Log Out
+   - Users can sign up, log in and log out.
+1. Artist page
+   - Logged in and non-logged in users can view an artist's uploaded songs.
+2. Upload/download songs
+   - Logged in users can upload songs. 
+   - Logged in and non-logged in users can download/listen to songs.
+   - Logged in users can update their own song information.
+   - Logged in users can delete their own songs.
+3. Song player
+   - Logged in and non-logged in users can play songs with a progress bar, and with continuous play
+4. Comments
+   - Logged in users can post comments on songs. 
+   - Logged in and non-logged in users can view comments.
+   - Logged in users can edit their own comments.
+   - Logged in users can delete their own comments.
+
+## Bonus
+
+1. Albums
+   - Logged in users can create photo albums.
+   - Logged in and non-logged in users can view photo albums.
+   - Logged in users can edit their own albums.
+   - Logged in users can delete their own albums.
+2. Search
+   - Logged in and non-logged in users can search for an artist, album, or song.
