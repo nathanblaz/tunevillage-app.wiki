@@ -31,6 +31,9 @@
 
 ### Comments routes
 
+- GET
+    - `api/comments/:id` 
+
 - POST
     - `api/comments`
 
@@ -46,7 +49,7 @@
 
 - `/login` Renders a login form
 - `/signup` Renders a signup form
-- `/users/:id` Renders a specific user page showing that user's uploaded songs
+- `/users/:id` Renders a specific user page showing that user's description and uploaded songs
 
 ### Song routes
 
