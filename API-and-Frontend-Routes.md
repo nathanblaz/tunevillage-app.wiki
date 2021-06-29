@@ -1,0 +1,56 @@
+## API Routes
+
+### Auth routes 
+
+- GET
+    - `api/auth/login`
+    - `api/auth/logout`
+    - `api/auth/signup`
+    - `api/auth/unauthorized`
+
+- POST
+    - `api/auth/login`
+    - `api/auth/logout`
+    - `api/auth/signup`
+
+### Song routes
+
+- GET
+    - `api/songs`
+
+- POST
+    - `api/songs`
+
+- PUT
+    - `api/songs/:id` 
+
+- DELETE
+    - `api/songs/:id`
+
+
+
+### Comments routes
+
+- POST
+    - `api/comments`
+
+- PUT
+    - `api/comments/:id` 
+
+- DELETE
+    - `api/comments/:id`
+
+## Frontend Routes
+
+### Users routes
+
+- `/login` Renders a login form
+- `/signup` Renders a signup form
+- `/users/:id` Renders a specific user page showing that user's uploaded songs
+
+### Song routes
+
+- `/users/:id/upload/` Renders a song upload page 
+- `/users/:id/songs/:id` Renders a specific song page. Comments and tags also render on this page.
+
+
