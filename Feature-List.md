@@ -9,13 +9,13 @@
    - Logged in and non-logged in users can download/listen to songs.
    - Logged in users can update their own song information.
    - Logged in users can delete their own songs.
-3. Song player
-   - Logged in and non-logged in users can play songs with a progress bar, and with continuous play
-4. Comments
+3. Comments
    - Logged in users can post comments on songs. 
    - Logged in and non-logged in users can view comments.
    - Logged in users can edit their own comments.
    - Logged in users can delete their own comments.
+4. Song player
+   - Logged in and non-logged in users can play songs with a progress bar, and with continuous play
 
 ## Bonus
 
