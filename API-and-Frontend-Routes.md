@@ -15,33 +15,17 @@
 
 ### Song routes
 
-- GET
-    - `api/songs`
-
-- POST
-    - `api/songs`
-
-- PUT
-    - `api/songs/:id` 
-
-- DELETE
-    - `api/songs/:id`
-
-
+- GET `api/songs`
+- POST `api/songs`
+- PUT `api/songs/:id` 
+- DELETE `api/songs/:id`
 
 ### Comments routes
 
-- GET
-    - `api/comments/:id` 
-
-- POST
-    - `api/comments`
-
-- PUT
-    - `api/comments/:id` 
-
-- DELETE
-    - `api/comments/:id`
+- GET `api/comments/:id` 
+- POST `api/comments`
+- PUT `api/comments/:id` 
+- DELETE `api/comments/:id`
 
 ## Frontend Routes
 
