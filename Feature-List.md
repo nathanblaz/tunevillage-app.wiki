@@ -4,6 +4,7 @@
    - Users can sign up, log in and log out.
 1. Artist page
    - Logged in and non-logged in users can view an artist's uploaded songs.
+   - Logged in users can edit a description and change the artwork of their artist page. 
 2. Upload/download songs
    - Logged in users can upload songs. 
    - Logged in and non-logged in users can download/listen to songs.
