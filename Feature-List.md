@@ -20,10 +20,14 @@
 
 ## Bonus
 
-1. Albums
+1. Pinned Songs
+   - Logged in users can pin a song to the top of their user page.
+   - Logged in users can remove pinned songs. 
+
+2. Albums
    - Logged in users can create photo albums.
    - Logged in and non-logged in users can view photo albums.
    - Logged in users can edit their own albums.
    - Logged in users can delete their own albums.
-2. Search
+3. Search
    - Logged in and non-logged in users can search for an artist, album, or song.
