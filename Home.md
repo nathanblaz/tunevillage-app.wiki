@@ -6,6 +6,4 @@ Welcome to the Showboat wiki!
 
 [[Feature List]]
 
-[[User Stories]]
-
 [[Wireframe]]
