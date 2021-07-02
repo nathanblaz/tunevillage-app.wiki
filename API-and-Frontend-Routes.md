@@ -21,8 +21,8 @@
 ### Song routes
 
 - GET 
-    - `api/songs/:username/`
-    - `api/songs/:id/`
+    - `api/songs/:username`
+    - `api/songs/:id`
 
 - POST `api/songs`
 - PUT `api/songs/:id` 
@@ -45,7 +45,7 @@
 
 ### Song routes
 
-- `/users/:id/upload/` Renders a song upload page 
+- `/users/:id/upload` Renders a song upload page 
 - `/users/:id/songs/:id` Renders a specific song page. Comments and tags also render on this page.
 
 
