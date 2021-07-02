@@ -12,6 +12,12 @@
     - `api/auth/logout`
     - `api/auth/signup`
 
+### User routes
+
+- GET 
+    - `users/`
+    - `users/:id`
+
 ### Song routes
 
 - GET `api/songs`
