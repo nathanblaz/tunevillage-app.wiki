@@ -17,13 +17,11 @@
 - GET 
     - `api/users/`
     - `api/users/:id`
+    - `api/users/songs`
 
 ### Song routes
 
-- GET 
-    - `api/songs/:username`
-    - `api/songs/:id`
-
+- GET `api/songs/:id`
 - POST `api/songs`
 - PUT `api/songs/:id` 
 - DELETE `api/songs/:id`
