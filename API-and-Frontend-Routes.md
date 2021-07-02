@@ -20,7 +20,10 @@
 
 ### Song routes
 
-- GET `api/songs`
+- GET 
+    - `api/songs/:username/`
+    - `api/songs/:id/`
+
 - POST `api/songs`
 - PUT `api/songs/:id` 
 - DELETE `api/songs/:id`
