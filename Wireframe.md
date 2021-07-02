@@ -1,1 +1,1 @@
-![](https://i.ibb.co/jg74H9f/tunevillage-wireframe-v1.png)
+![](https://github.com/nathanblaz/tunevillage-app/blob/main/documentation/tunevillage-wireframe-v1.png?raw=true)
