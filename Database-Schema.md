@@ -1,1 +1,1 @@
-![](https://i.ibb.co/K0GcXb1/tunevillage-v2-without-albums.png)
+![](https://github.com/nathanblaz/tunevillage-app/blob/1e1a7f83da4dbc75b4e04a48b1b86f32d7221e51/documentation/tunevillage-v2-without-albums.png)
