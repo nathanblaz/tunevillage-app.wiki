@@ -15,8 +15,8 @@
 ### User routes
 
 - GET 
-    - `users/`
-    - `users/:id`
+    - `api/users/`
+    - `api/users/:id`
 
 ### Song routes
 
