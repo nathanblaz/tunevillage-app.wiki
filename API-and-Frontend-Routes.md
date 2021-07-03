@@ -9,6 +9,7 @@
 
 - POST
     - `api/auth/login`
+    - `api/auth/demo`
     - `api/auth/signup`
 
 ### User routes
