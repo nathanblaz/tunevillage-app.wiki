@@ -3,13 +3,12 @@
 ### Auth routes 
 
 - GET
-    - `api/auth/login`
+    - `api/auth/`
     - `api/auth/logout`
     - `api/auth/unauthorized`
 
 - POST
     - `api/auth/login`
-    - `api/auth/logout`
     - `api/auth/signup`
 
 ### User routes
