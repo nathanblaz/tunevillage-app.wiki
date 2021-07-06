@@ -19,6 +19,9 @@
     - `api/users/:id`
     - `api/users/songs`
 
+- POST
+    - `api/users/avatar`
+
 ### Song routes
 
 - GET `api/songs/:id`
